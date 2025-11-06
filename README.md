@@ -60,4 +60,15 @@ Compare and contrast these two options. Which would _you_ choose and why? What a
 
 ### Response
 
-Add your response here...
+#### Array of Objects (`usersArray`)
+
+With an **array of objects**, each user is one item in a list. It’s easy to **loop** through all the users or do things like **filter** or **sort** them. But if you want to find one specific user, you have to search through the whole array, which can take longer if there are a lot of users.
+
+#### Object of Objects (`usersObject`)
+
+With an **object of objects**, each user has a key (like `username`), so you can get their info right away without looping. For example, you can just do `usersObject["Patrick"]` to get Patrick’s data. The downside is that it’s not as simple to go through every user. You’d need to use `Object.keys()` or something similar.
+
+#### Which I’d choose
+
+I’d probably pick the **object of objects** if I needed to quickly look up users by name, since it’s faster. But if I needed to do things with all the users, like sort them or make a list, the **array of objects** would be easier. Arrays are better for lists and loops, and objects are better for quick lookups.
+
